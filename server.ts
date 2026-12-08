@@ -1310,6 +1310,8 @@ async function startServer(): Promise<void> {
       res.sendFile(path.join(distDir, 'index.html'));
     });
   } else {
+    const publicDir = path.resolve(process.cwd(), 'public');
+    app.use(express.static(publicDir));
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
