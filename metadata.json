@@ -1,0 +1,8 @@
+{
+  "name": "BASILEIA — Seminário Teológico",
+  "description": "Plataforma acadêmica do Seminário Teológico Basileia. Pela Palavra. Para o Reino.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
